@@ -1,0 +1,6 @@
+*.pyc
+__pycache__/
+output/
+skill_db/
+tests/sample_video.mp4
+.env

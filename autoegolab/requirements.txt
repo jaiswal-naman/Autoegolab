@@ -1,0 +1,12 @@
+pydantic>=2.8.0
+instructor
+ray[serve,default]
+lancedb
+pyarrow
+psycopg2-binary
+boto3
+opencv-python-headless
+numpy
+scikit-learn
+langgraph>=0.0.30
+gradio>=4.40.0
